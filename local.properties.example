@@ -1,0 +1,4 @@
+# Android Studio crea sdk.dir automáticamente. Conserva la ruta de tu equipo.
+# sdk.dir=/home/TU_USUARIO/Android/Sdk
+# Agrega tu clave sin comillas. Si queda vacía, la app muestra el catálogo alternativo.
+MAPS_API_KEY=
